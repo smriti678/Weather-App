@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: initial;
+}
+
+body {
+  background: #B0E0E6;
+}
+
+.container {
+  width: 420px;
+  height: 450px;
+  background: linear-gradient(#111, #ebecf0);
+  margin: 100px auto 0;
+  border-radius: 25px;
+  padding: 30px 35px;
+  text-align: center;
+  color: #ebfffc;
+}
+
+.search-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  float: left;
+  border: none;
+  outline: none;
+  background: #ebfffc;
+  color: #111;
+  padding: 15px 20px;
+  height: 60px;
+  width: 270px;
+  border-radius: 30px;
+  flex: 0;
+  font-size: 25px;
+}
+
+.search-box button {
+  float: right;
+  border: none;
+  outline: none;
+  background: #ebfffc;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+}
+
+.search-box button img {
+  width: 37px;
+  height: 37px;
+}
+
+.weather-details {
+  margin-bottom: 20px;
+}
+
+.forecast-details,
+.past-weather-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.day-forecast,
+.past-card {
+  width: 100%;
+  background: #333;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  display:flexbox;
+}
+
+.day-forecast p,
+.past-card p {
+  color: #fff;
+}
+
+.day-forecast img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}

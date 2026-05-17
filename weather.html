@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form id="weatherForm" class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter city name" />
+        <button type="submit">
+          <img src="search.png" alt="Search Icon" />
+        </button>
+      </form>
+      <div class="weather-details">
+        <div class="weather-card" id="weatherCard"></div>
+        <div class="past-weather-card" id="past-weather-card">
+          <br />
+          <br />
+          <h2>Past 7 days Weather of Darwin</h2>
+          <div id="forecastDays"></div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
